@@ -1,0 +1,50 @@
+@import "../partials/reset";
+@import "../partials/font";
+@import "../partials/color";
+@import "../partials/bottoni";
+@import "../partials/spacing";
+@import "../partials/mixins";
+@import "../partials/animations";
+
+h1 {
+  font-size: map-get($size-map, xxl);
+  color: black;
+  @include p-md;
+}
+header {
+  background-color: $bg-hero;
+  color: $text-color;
+}
+p {
+  font-size: map-get($size-map, xl);
+  @include p-md;
+}
+nav {
+  width: 100%;
+  background-color: $bg-hero;
+  @include centra;
+  margin-bottom: 10%;
+  div img {
+    width: 75px;
+  }
+  ul {
+    @include centra;
+    margin-right: 20%;
+  }
+}
+img {
+  @include box;
+}
+header section div img {
+  width: $size-img;
+}
+section {
+  @include sezione;
+}
+.testo {
+  max-width: 50%;
+  margin: 10px;
+}
+.quattro {
+  @include allinea;
+}

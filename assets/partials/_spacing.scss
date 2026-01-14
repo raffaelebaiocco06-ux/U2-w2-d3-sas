@@ -1,0 +1,12 @@
+$padding-map: (
+  sm: 12px,
+  md: 16px,
+  xl: 20px,
+  xxl: 35px,
+);
+
+@each $key, $value in $padding-map {
+  .p-#{$key} {
+    padding: $value;
+  }
+}
