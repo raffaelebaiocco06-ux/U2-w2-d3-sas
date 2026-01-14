@@ -20,7 +20,21 @@
   display: flex;
 }
 
-@mixin btn {
+@mixin btn-styles($btn-color) {
+  color: white;
   padding: 10px 5px;
   border-radius: 8px;
+  background-color: $btn-color;
+}
+/*$bottone1: #0e6cff;
+$bottone2: #ff8700;
+$bottone3: #4caf50;*/
+.bt1 {
+  @include btn-styles($bottone1);
+}
+.bt3 {
+  @include btn-styles($bottone2);
+}
+.bt3 {
+  @include btn-styles($bottone3);
 }
