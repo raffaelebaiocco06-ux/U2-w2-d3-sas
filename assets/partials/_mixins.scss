@@ -19,3 +19,8 @@
 @mixin sezione {
   display: flex;
 }
+
+@mixin btn {
+  padding: 10px 5px;
+  border-radius: 8px;
+}

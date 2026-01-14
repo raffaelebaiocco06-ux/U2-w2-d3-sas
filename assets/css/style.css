@@ -133,6 +133,18 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+button:nth-of-type(1) {
+  background-color: #0e6cff;
+}
+
+button:nth-of-type(2) {
+  background-color: #ff8700;
+}
+
+button:nth-of-type(3) {
+  background-color: #4caf50;
+}
+
 .p-sm {
   padding: 12px;
 }
@@ -283,7 +295,6 @@ table {
 h1 {
   font-size: 35px;
   color: black;
-  margin-bottom: 10px;
 }
 
 header {
@@ -321,6 +332,10 @@ img {
   background-color: #640fc5;
 }
 
+header section div img {
+  width: 500px;
+}
+
 section {
   display: flex;
 }
@@ -334,4 +349,20 @@ section {
   margin-top: 7%;
   display: flex;
   justify-content: center;
+}
+
+.testo button:nth-of-type(1) {
+  background-color: #0e6cff;
+  padding: 10px 5px;
+  border-radius: 8px;
+}
+.testo button:nth-of-type(2) {
+  background-color: #ff8700;
+  padding: 10px 5px;
+  border-radius: 8px;
+}
+.testo button:nth-of-type(3) {
+  background-color: #4caf50;
+  padding: 10px 5px;
+  border-radius: 8px;
 }/*# sourceMappingURL=style.css.map */
